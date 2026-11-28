@@ -1,14 +1,14 @@
 [
     {
-        "nome": "zainab",
-        "senha": "z1234"
-    },
-    {
-        "nome": "julia",
+        "nome": "usuario1",
         "senha": "1234"
     },
     {
-        "nome": "juliajson",
-        "senha": "json"
+        "nome": "usuario2",
+        "senha": "1234"
+    },
+    {
+        "nome": "admin",
+        "senha": "admin"
     }
 ]

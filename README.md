@@ -20,3 +20,5 @@ Dependências externas:
 
 - `controle-financeiro-residencial`: `fpdf`
 - `prova2-catalogo-filmes`: `requests`, `Pillow` e uma chave da [API OMDb](https://www.omdbapi.com/apikey.aspx) na variável de ambiente `OMDB_API_KEY`
+
+Usuários de teste do `prova2-catalogo-filmes` (definidos em `usuarios.json`): `usuario1` / `1234`, `usuario2` / `1234` e `admin` / `admin`.
